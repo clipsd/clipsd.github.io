@@ -1,6 +1,6 @@
 # ClipSD 1.37.1: screenshot tool with an editor for Windows and Linux
 
-Free screenshot tool with an editor for Windows and Linux: capture an area with Alt+W, add arrows, numbers, callouts, blur, crop, copy text from images and translate text on screen.
+Free screenshot tool with an editor for Windows and Linux: capture an area with Alt+W, add arrows, numbers, callouts, blur, crop, copy text from images and translate text on screen. The screenshot pastes into any chat, including ChatGPT, Claude and AI agents.
 
 Facts:
 - Free of charge, no ads, no account, no trial. License: GNU GPL v3 or later (SPDX: GPL-3.0-or-later).
@@ -17,7 +17,7 @@ Facts:
 
 1. Press Alt+W and select: The screen freezes. Select the part you need: the magnifier next to the cursor helps you hit the edge exactly. Enter opens the editor.
 2. Mark what matters: An arrow, a number, a frame, a label or a marker. Blur hides faces and addresses.
-3. Paste it into a chat: Enter copies the screenshot. Paste it into a messenger, an e-mail or a document with the usual Ctrl+V.
+3. Paste it into a chat: Enter copies the screenshot. Paste it into a messenger, an e-mail, a document or an AI chat with the usual Ctrl+V.
 
 ## Text from images
 
@@ -55,6 +55,54 @@ Press Alt+W, select the foreign text and press "Translate" or Ctrl+L. A whole mo
 - Open windows: The button at the bottom of the selection panel or the W key: pick a window and the frame fits it exactly.
 - From phone: A tile on the selection panel and a button in the editor: take a photo with the phone camera and it lands in the screenshot as a separate picture.
 - Your language: 12 interface languages. You choose the language when you first start the program and can change it in the settings or in the menu of the icon next to the clock.
+
+## Screenshots for AI chats and agents
+
+The same steps as on the page https://clipsd.github.io/en/screenshot-for-ai.html:
+
+ClipSD is a free screenshot tool with an editor for Windows and Linux. The screenshot goes straight to the clipboard, so it works with any AI chat that accepts a pasted image. No browser extension and no API key.
+
+### How to show your screen to an AI: four steps
+
+1. Capture just the part you need. Press Alt+W and select what your question is about. No marks needed? Press Ctrl+C right away and the screenshot is on the clipboard.
+2. Add numbers. Enter opens the editor. Circles 1, 2, 3 and arrows point to a place better than words: "move button 2 below field 1".
+3. Cover private data. The "Hide personal data" button (key H) covers phone numbers, e-mails, card numbers and API keys by itself. Check the screenshot and cover the rest: a rectangle (key R) with Ctrl held down. Faces and addresses: blur (key B).
+4. Paste it into the chat. Enter copies the screenshot. Click the message box, press Ctrl+V and type your question.
+
+### Where to paste
+
+| Where you work | What to do |
+|---|---|
+| ChatGPT, Claude and other AI chats in the browser | Click the message box and press Ctrl+V. |
+| Claude Code in the terminal | Ctrl+V on Linux (xclip or wl-clipboard must be installed), Alt+V on Windows and WSL. A mark like [Image #1] appears in the line. |
+| An AI assistant in a code editor | Ctrl+V in its chat box. |
+| An agent on a server, you are connected over SSH | The clipboard does not carry an image there. Copy the screenshot file to the server and give the agent its path. |
+| The image does not paste | Drag the file into the chat or give the agent its path. ClipSD saves every screenshot by itself: Downloads\Screenshots on Windows, Downloads/Screenshots on Linux. You can change the folder in the settings. |
+
+### What to write next to the screenshot
+
+- "This error appears after I press button 2. What does it mean and what should I do?"
+- "Make button 1 as wide as field 2. Do not change anything else."
+- "Explain settings 1, 2 and 3 in plain words. Which ones should I turn on?"
+- "Check the table: is the total in row 3 correct?"
+
+### A phone photo into an AI chat on the computer
+
+Press "From phone", point the phone camera at the QR code (the phone and the computer must be on the same Wi-Fi network) and take a photo of a device, a paper or another screen. It opens in the ClipSD editor, and the rest is the same: numbers, Enter, Ctrl+V. Details: Screenshot and photo from the phone.
+
+### So that the AI can read small text
+
+- Capture a part, not the whole screen. AI services scale large images down, and small print gets lost.
+- "Long screenshot" captures a whole page or conversation. If it is very long, take two or three screenshots: one long strip will be scaled down a lot.
+- Need exact characters (an error code, an order number, an address)? Press "Copy text" (Ctrl+T while selecting an area, key I in the editor), select what you need and paste it as text next to the screenshot.
+
+### What goes online
+
+ClipSD does not send your screenshots anywhere. The program itself goes online to translate text when you ask for it and to check for a new version (everything is listed in the privacy policy). A phone photo travels over your Wi-Fi. The image reaches the AI service when you paste it into the chat yourself, and from then on the rules of that service apply. So cover passwords, keys and other people's data before you paste.
+
+Download ClipSD free for Windows and Linux
+
+ChatGPT belongs to OpenAI, Claude and Claude Code belong to Anthropic. ClipSD is an independent program and is not connected with these companies.
 
 ## Keyboard shortcuts (defaults)
 
@@ -118,6 +166,9 @@ A: ClipSD works on both Windows and Linux; the Snipping Tool exists only on Wind
 
 Q: Which Linux does ClipSD run on?
 A: Any 64-bit (x86-64) Linux with glibc 2.35 or newer: Ubuntu 22.04+, Linux Mint 21+, Debian 12+, Fedora 36+, openSUSE Tumbleweed, Arch and its derivatives, Zorin OS 17+, Pop!_OS 22.04+, elementary OS 7+ and similar. Not supported: ARM (Raspberry Pi and others), Ubuntu 20.04 and older, Debian 11, CentOS 7. One build for all of these systems: everything needed is inside the archive, so there are no separate packages per version. Alt+W: GNOME and X11 sessions set it by themselves; in KDE and other Wayland desktops assign it in the keyboard settings.
+
+Q: How do I send a screenshot to ChatGPT, Claude or another AI?
+A: Press Alt+W and select the place. No marks needed: press Ctrl+C. With marks: Enter opens the editor, add numbers or an arrow and press Enter again, the screenshot is copied. Click the message box of the AI chat and press Ctrl+V. Before that, cover passwords and keys with "Hide personal data" or a filled rectangle. In Claude Code in a Windows terminal paste with Alt+V, on Linux with Ctrl+V.
 
 ## Install
 
